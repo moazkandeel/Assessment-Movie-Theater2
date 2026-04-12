@@ -1,0 +1,14 @@
+D:\Cairo Code School (Assessment)\s3\Assessment-Movie Theater2\Assessment-Movie Theater2\bin\Debug\net8.0\Assessment-Movie Theater2.exe
+D:\Cairo Code School (Assessment)\s3\Assessment-Movie Theater2\Assessment-Movie Theater2\bin\Debug\net8.0\Assessment-Movie Theater2.deps.json
+D:\Cairo Code School (Assessment)\s3\Assessment-Movie Theater2\Assessment-Movie Theater2\bin\Debug\net8.0\Assessment-Movie Theater2.runtimeconfig.json
+D:\Cairo Code School (Assessment)\s3\Assessment-Movie Theater2\Assessment-Movie Theater2\bin\Debug\net8.0\Assessment-Movie Theater2.dll
+D:\Cairo Code School (Assessment)\s3\Assessment-Movie Theater2\Assessment-Movie Theater2\bin\Debug\net8.0\Assessment-Movie Theater2.pdb
+D:\Cairo Code School (Assessment)\s3\Assessment-Movie Theater2\Assessment-Movie Theater2\obj\Debug\net8.0\Assessment-Movie Theater2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Cairo Code School (Assessment)\s3\Assessment-Movie Theater2\Assessment-Movie Theater2\obj\Debug\net8.0\Assessment-Movie Theater2.AssemblyInfoInputs.cache
+D:\Cairo Code School (Assessment)\s3\Assessment-Movie Theater2\Assessment-Movie Theater2\obj\Debug\net8.0\Assessment-Movie Theater2.AssemblyInfo.cs
+D:\Cairo Code School (Assessment)\s3\Assessment-Movie Theater2\Assessment-Movie Theater2\obj\Debug\net8.0\Assessment-Movie Theater2.csproj.CoreCompileInputs.cache
+D:\Cairo Code School (Assessment)\s3\Assessment-Movie Theater2\Assessment-Movie Theater2\obj\Debug\net8.0\Assessment-Movie Theater2.dll
+D:\Cairo Code School (Assessment)\s3\Assessment-Movie Theater2\Assessment-Movie Theater2\obj\Debug\net8.0\refint\Assessment-Movie Theater2.dll
+D:\Cairo Code School (Assessment)\s3\Assessment-Movie Theater2\Assessment-Movie Theater2\obj\Debug\net8.0\Assessment-Movie Theater2.pdb
+D:\Cairo Code School (Assessment)\s3\Assessment-Movie Theater2\Assessment-Movie Theater2\obj\Debug\net8.0\Assessment-Movie Theater2.genruntimeconfig.cache
+D:\Cairo Code School (Assessment)\s3\Assessment-Movie Theater2\Assessment-Movie Theater2\obj\Debug\net8.0\ref\Assessment-Movie Theater2.dll
